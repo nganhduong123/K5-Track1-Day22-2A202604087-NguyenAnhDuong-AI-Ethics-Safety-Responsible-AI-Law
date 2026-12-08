@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Robotaxi Cruise kéo lê người đi bộ ở San Francisco (2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Cruise LLC (công ty xe tự lái do General Motors sở hữu phần lớn) · robotaxi không người lái dùng hệ thống lái tự động (ADS) của Cruise, trong đó có phân hệ phát hiện va chạm (Collision Detection Subsystem) [1][2] |
+| 2. Thời gian, địa điểm / bối cảnh | 02/10/2023 · San Francisco, California, Mỹ · robotaxi chạy **không có người lái** trên đường công cộng. Một người đi bộ bị một xe khác do người lái điều khiển tông trước và văng sang làn xe của Cruise [2][4] |
+| 3. AI được dùng để làm gì | ADS tự lái hoàn toàn. Collision Detection Subsystem phát hiện va chạm và **chọn phản ứng sau va chạm**: tấp vào lề tránh dòng xe, hoặc dừng tại chỗ [2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** xe Cruise đánh lái, phanh gấp nhưng vẫn va vào người đi bộ. ADS hiểu sai đây là va chạm bên hông (lateral collision) nên ra lệnh cho xe tấp lề, kéo người đi bộ đang ở dưới gầm xe về phía trước khoảng 20 feet [1][2]. Hai báo cáo sự cố ban đầu Cruise gửi NHTSA bỏ sót chi tiết sau va chạm này; NHTSA chỉ phát hiện khi xem video mà họ yêu cầu Cruise cung cấp [1]. Sau đó Cruise dừng toàn bộ đội xe không người lái, thu hồi phần mềm và bị California thu giấy phép chạy không người lái [2][4] |
+| 5. Số liệu có nguồn | • **Khoảng 20 feet** (khoảng 6 m): quãng đường xe kéo lê người đi bộ trước khi dừng hẳn [1] <br>• **950** bộ ADS (toàn bộ đội xe dùng phần mềm này) bị thu hồi phần mềm, recall 23E-086 nộp ngày 07/11/2023 [2] <br>• **26/10/2023**: Cruise dừng toàn bộ đội xe không người lái [2] <br>• **1,5 triệu USD**: tiền phạt trong consent order vì **2** báo cáo bỏ sót chi tiết sau va chạm [1] <br>• **2 năm**: thời hạn cơ bản của consent order, NHTSA có thể gia hạn thêm 1 năm [1] <br>• **10–100 triệu dặm**: Cruise tự ước tính, trước bản cập nhật, một va chạm tương tự có nguy cơ gây thương tích nghiêm trọng có thể lặp lại trung bình mỗi 10 đến 100 triệu dặm chạy [3] |
+| 6. Nguồn | [1] NHTSA · "NHTSA Announces Consent Order with Cruise After Company Failed to Fully Report Crash Involving Pedestrian" · National Highway Traffic Safety Administration · 30/09/2024 · https://www.nhtsa.gov/press-releases/consent-order-cruise-crash-reporting <br>[2] Cruise LLC (nộp cho NHTSA) · "Part 573 Safety Recall Report 23E-086" · NHTSA · nộp 07/11/2023 · https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23E086-7725.PDF <br>[3] FOX Business · "Cruise recalling 950 driverless cars after pedestrian crash" · FOX Business · 11/2023, truy cập 08/12/2026 · https://www.foxbusiness.com/markets/cruise-recalling-950-driverless-cars-after-pedestrian-crash <br>[4] NBC News · "GM's Cruise recalls 950 robotaxis after pedestrian collision" · NBC News · 08/11/2023 · https://www.nbcnews.com/tech/tech-news/gms-cruise-recalls-950-robotaxis-pedestrian-collision-rcna124195 |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** xe kéo lê người đi bộ khoảng 20 feet [1]; Cruise tự xác nhận ADS phân loại sai thành va chạm bên hông và chọn tấp lề thay vì dừng yên [2]; 2 báo cáo gửi NHTSA bỏ sót chi tiết sau va chạm, phạt 1,5 triệu USD [1]; thu hồi phần mềm 950 xe [2]; California thu giấy phép chạy không người lái [4]. <br>**Nhận định của tôi:** đây là lỗi ở một **ca ngoại lệ hiếm** (người nằm dưới gầm sau khi bị xe khác tông) mà quy tắc phản ứng sau va chạm không tính tới. Khi không có tài xế, quy tắc mặc định "tấp lề cho an toàn" lại thành hành động gây hại. Lỗi thứ hai là ở quản trị: báo cáo thiếu làm chậm việc cơ quan quản lý hiểu đúng rủi ro. <br>**Chưa có bằng chứng:** model nhận thức có phát hiện được người dưới gầm hay không và vì sao (nguồn chỉ nói ADS phân loại sai loại va chạm); có nhân viên điều phối từ xa can thiệp hay không; mức độ thương tích cụ thể của nạn nhân (các nguồn tôi dùng không công bố). Con số 10–100 triệu dặm là **ước tính Cruise tự công bố**, chưa thấy bên thứ ba kiểm chứng, và không có trong recall report [2]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Vài giây ngay sau va chạm, khi Collision Detection Subsystem phải chọn giữa "dừng yên" và "tấp lề" trong lúc có người nằm dưới gầm xe, và không có tài xế trong xe để can thiệp [2] |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ (**không dùng** dịch vụ); người đi đường khác ở San Francisco; lực lượng cứu hộ tại hiện trường; khách hàng robotaxi; Cruise và General Motors; cơ quan quản lý (NHTSA, DMV California) nhận báo cáo thiếu |
+| 3. Failure mode | **Không chuyển người (escalation failure):** căn cứ [2] gặp tình huống ngoại lệ (va chạm với người ở thấp sát mặt đường), hệ thống vẫn tự xử lý bằng cách tấp lề thay vì dừng yên chờ đánh giá. Theo khung của slide, đây là ca hệ thống đáng ra phải dừng lại nhưng vẫn tiếp tục hành động. <br>Việc báo cáo thiếu cho NHTSA [1] là lỗi quản trị của doanh nghiệp, không phải kiểu lỗi của AI, nên tôi không xếp vào 8 kiểu. |
+| 4. Layer bắt đầu lỗi | **Safety system** (có căn cứ): recall report xác định lỗi nằm ở Collision Detection Subsystem, phân hệ chọn phản ứng sau va chạm; nó phân loại sai thành va chạm bên hông và ra lệnh tấp lề [2]. <br>**Model nhận thức:** chưa đủ dữ liệu. Giả thuyết: perception không nhận ra người ở dưới gầm, vì nguồn [2] mô tả tình huống là va chạm với người nằm thấp sát mặt đường trên đường đi của xe. |
+| 5. Harm xảy ra là gì? | • Người đi bộ: bị **kéo lê khoảng 20 feet** dưới gầm xe (đã xảy ra) [1]; mức thương tích cụ thể không có trong nguồn tôi dùng. <br>• Cơ quan quản lý: nhận **2 báo cáo thiếu** chi tiết, chậm hiểu đúng sự cố (đã xảy ra) [1]. <br>• Cruise và GM: phạt 1,5 triệu USD, thu hồi phần mềm 950 xe, dừng đội xe, mất giấy phép ở California (đã xảy ra) [1][2][4]. <br>• Khách hàng robotaxi: mất dịch vụ khi đội xe bị dừng (đã xảy ra) [2]. <br>• Người đi đường khác: **nguy cơ** gặp phản ứng sai tương tự trước khi phần mềm được sửa (nguy cơ, theo ước tính của Cruise [3]). |
+| 6. Harm lens | Injury (tổn hại thể chất). Phụ: mất niềm tin và trách nhiệm giải trình do báo cáo thiếu cho cơ quan quản lý [1] |
+| 7. Severity | **Cao:** xe kéo lê người đi bộ đang mắc dưới gầm khoảng 20 feet [1]. Tôi không chấm "Nghiêm trọng" vì các nguồn tôi dùng không công bố mức thương tích cụ thể |
+| 8. Scale | **1 người** bị hại trực tiếp [1]. Phạm vi phơi nhiễm: **950** xe chạy phần mềm có lỗi [2] |
+| 9. Probability | **Thấp, theo ước tính của chính Cruise:** một va chạm tương tự có nguy cơ thương tích nghiêm trọng có thể xảy ra trung bình mỗi 10 đến 100 triệu dặm [3]; recall report cũng nói tình huống này hiếm [2]. Đây là ước tính doanh nghiệp tự công bố |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity dựa trên mô tả của NHTSA về việc kéo lê 20 feet [1]; không có dữ liệu thương tích nên dừng ở mức Cao. Scale dùng số người bị hại trực tiếp và số xe trong recall [2]. Probability chỉ có con số ước tính do Cruise tự công bố [3], nên tôi ghi rõ nguồn gốc và mức chắc chắn thấp. Frequency để trống vì các nguồn chỉ ghi nhận **một** sự cố kiểu này và không có dữ liệu quãng đường để quy ra tần suất. |
